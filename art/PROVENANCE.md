@@ -10,3 +10,8 @@
 - What: a 2 x 1 sprite (1200 x 600, cells 600 x 600, transparent): cell 0 = cat (Vietnamese Mèo reading of the Rabbit year), cell 1 = water buffalo (Trâu reading of the Ox year).
 - Source: `design/illustrations/set-r3/transparent/{cat,water-buffalo}.png` (same set and status as above: AI-made, first-pass agent review only, rights UNKNOWN, not reviewed by a native Vietnamese reader). Built by `web/scripts/build-vi-sprite.mjs` (same recipe as the main sheet). No new art was made.
 - Use: `src/lib/share.ts` loads it only when the current locale names an animal Mèo or Trâu, and picks the cell by the name the card shows. Nothing is drawn for those names if the sheet fails to load (glyph layout instead).
+
+# og/<animal>.png: provenance (2026-11-27)
+- What: fourteen 1200 x 630 link-preview pictures (twelve animals, plus cat and water buffalo for the Vietnamese readings of Rabbit and Ox): the r3 art from `design/illustrations/set-r3/transparent/` centred on the paper colour (#FBF3E4), no text. Built by `web/scripts/build-og.mjs`; no new art was made.
+- Use: `og:image` and `twitter:image` of the public `/zodiac/<animal>/` pages (the page a share link opens), and the picture on that page. The file name names the animal on purpose: that page is the shared thing, not anyone's birth data.
+- Status: same as the sheets above: AI-made, first-pass agent review only, rights UNKNOWN, not reviewed by a native reader.
