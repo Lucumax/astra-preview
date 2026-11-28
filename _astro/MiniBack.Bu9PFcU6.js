@@ -1,0 +1,1 @@
+import{i as e,t}from"./hooks.XhkaGlwP.js";import{X as n,t as r}from"./jsxRuntime.HnKQ9JlP.js";import{i}from"./zodiac.DUqSCzWA.js";function a({path:a}){let[o,s]=e(null);return t(()=>{s(i(window.location.search))},[]),r(`p`,{children:r(`a`,{class:`link-arrow`,href:o?`${a}?e=${o}`:a,"data-testid":`mini-back`,children:n(`mini.full.back`)})})}export{a as default};
