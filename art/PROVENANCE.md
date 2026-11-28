@@ -30,3 +30,5 @@ Status for every file in this section: AI-made (Codex image tool), first-pass ag
 - Status: same as the sheets above: AI-made, first-pass agent review only, rights UNKNOWN, not reviewed by a native reader.
 
 - 2026-11-28 ~13:00 ET: `race-band.webp` rebuilt from race band v2 (the Rat leads, as in the story; v1 had the Pig in front). Same status: AI-made, first-pass review only, not yet reviewed by Walter or a native reader, rights UNKNOWN.
+
+- 2026-11-28 (freeze batch, Walter's decision in `ops/DECISIONS.md`): the site no longer shows a per-item AI label on these files ("Illustration made with AI" under the result, the home example and the zodiac pages, and the share-card note are removed). AI use is described once on the Method page (`/method#ai`). The status of every file is unchanged: AI-made (Codex image tool), first-pass review only, not yet reviewed by Walter or a native reader, rights UNKNOWN. No file was rebuilt; dark mode only changes the CSS filter on `hero-goat*.webp` and `race-band*.webp`.
