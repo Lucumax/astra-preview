@@ -1,1 +1,0 @@
-import{i as e,t}from"./hooks.XhkaGlwP.js";import{t as n}from"./MiniLink.C0bz78RG.js";import{i as r}from"./zodiac.gKeZVI5_.js";import{t as i}from"./jsxRuntime.B8pW8_7z.js";function a({animal:a}){let[o,s]=e(null);return t(()=>{s(r(window.location.search))},[]),i(n,{animal:a,element:o})}export{a as default};
